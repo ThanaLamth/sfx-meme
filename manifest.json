@@ -1,0 +1,435 @@
+[
+  {
+    "file": "sfx/amongus.wav",
+    "type": "sfx",
+    "bytes": 839058,
+    "duration": 4.37,
+    "use": "Among Us role reveal: báo hiệu sắp làm trò (target locked)"
+  },
+  {
+    "file": "sfx/bruh.wav",
+    "type": "sfx",
+    "bytes": 75814,
+    "duration": 0.79,
+    "use": "Bruh: bất lực, cạn lời"
+  },
+  {
+    "file": "sfx/buzzer.wav",
+    "type": "sfx",
+    "bytes": 105676,
+    "duration": 1.1,
+    "use": "Buzzer: sai, bị bác bỏ"
+  },
+  {
+    "file": "sfx/correct.wav",
+    "type": "sfx",
+    "bytes": 114732,
+    "duration": 1.19,
+    "use": "Correct Answer GameShow: trả lời đúng"
+  },
+  {
+    "file": "sfx/crickets.wav",
+    "type": "sfx",
+    "bytes": 249794,
+    "duration": 2.6,
+    "use": "Crickets: im lặng ngượng ngùng"
+  },
+  {
+    "file": "sfx/ding.wav",
+    "type": "sfx",
+    "bytes": 153778,
+    "duration": 1.6,
+    "use": "Ding: báo kết quả, tin vui"
+  },
+  {
+    "file": "sfx/dundun.wav",
+    "type": "sfx",
+    "bytes": 336182,
+    "duration": 3.5,
+    "use": "Dun Dun Dunnn: sắp lộ bí mật"
+  },
+  {
+    "file": "sfx/error.wav",
+    "type": "sfx",
+    "bytes": 87114,
+    "duration": 0.91,
+    "use": "Error: lỗi logic, não đứng hình"
+  },
+  {
+    "file": "sfx/gun.wav",
+    "type": "sfx",
+    "bytes": 118718,
+    "duration": 1.23,
+    "use": "Gunshot: nổi nóng, mắng dồn dập"
+  },
+  {
+    "file": "sfx/pipe.wav",
+    "type": "sfx",
+    "bytes": 211374,
+    "duration": 2.2,
+    "use": "Metal Pipe Falling: nhận ra mình sai"
+  },
+  {
+    "file": "sfx/punch.wav",
+    "type": "sfx",
+    "bytes": 112096,
+    "duration": 1.17,
+    "use": "Punch: nhấn mạnh câu gắt"
+  },
+  {
+    "file": "sfx/scratch.wav",
+    "type": "sfx",
+    "bytes": 86574,
+    "duration": 0.9,
+    "use": "Record scratch: câu bất ngờ, khựng lại"
+  },
+  {
+    "file": "sfx/thud.wav",
+    "type": "sfx",
+    "bytes": 109614,
+    "duration": 1.14,
+    "use": "Instagram thud: cú đáp trả ngắn, gây sốc"
+  },
+  {
+    "file": "sfx/vine.wav",
+    "type": "sfx",
+    "bytes": 112110,
+    "duration": 1.17,
+    "use": "Vine Boom: punchline, bằng chứng quyết định"
+  },
+  {
+    "file": "sfx/violin.wav",
+    "type": "sfx",
+    "bytes": 307392,
+    "duration": 3.2,
+    "use": "Sad Violin: than khổ"
+  },
+  {
+    "file": "sfx/yippee.wav",
+    "type": "sfx",
+    "bytes": 212424,
+    "duration": 2.21,
+    "use": "YIPPEE: vui sai thời điểm"
+  },
+  {
+    "file": "sfx/source-mp3/bruh.mp3",
+    "type": "sfx",
+    "bytes": 21466,
+    "duration": 0.82,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/buzzer.mp3",
+    "type": "sfx",
+    "bytes": 29604,
+    "duration": 1.18,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/correct-answer-gameshow.mp3",
+    "type": "sfx",
+    "bytes": 32145,
+    "duration": 1.27,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/crickets-awkward-silence.mp3",
+    "type": "sfx",
+    "bytes": 97976,
+    "duration": 4,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/ding-sound-effect.mp3",
+    "type": "sfx",
+    "bytes": 72258,
+    "duration": 2.95,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/dun-dun-dunnn.mp3",
+    "type": "sfx",
+    "bytes": 124296,
+    "duration": 5.12,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/error-soundss.mp3",
+    "type": "sfx",
+    "bytes": 25229,
+    "duration": 0.99,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/gunshottttt.mp3",
+    "type": "sfx",
+    "bytes": 32121,
+    "duration": 1.25,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/instagram-thud.mp3",
+    "type": "sfx",
+    "bytes": 31501,
+    "duration": 1.25,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/metal-pipe.mp3",
+    "type": "sfx",
+    "bytes": 68490,
+    "duration": 2.79,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/punch-sound.mp3",
+    "type": "sfx",
+    "bytes": 38391,
+    "duration": 1.53,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/sad-violin-the-meme-one.mp3",
+    "type": "sfx",
+    "bytes": 111142,
+    "duration": 4.55,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/vine-boom.mp3",
+    "type": "sfx",
+    "bytes": 32117,
+    "duration": 1.25,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "sfx/source-mp3/yippeeeeeeeeeeeeee.mp3",
+    "type": "sfx",
+    "bytes": 65363,
+    "duration": 2.65,
+    "use": "Bản MP3 gốc từ UseSounds"
+  },
+  {
+    "file": "ui/bubble-pop.mp3",
+    "type": "ui",
+    "bytes": 13311,
+    "duration": 0.48,
+    "use": "Pop bubble (mascot nói)"
+  },
+  {
+    "file": "ui/key_delete.wav",
+    "type": "ui",
+    "bytes": 1520,
+    "duration": 0.02,
+    "use": "Gõ phím iPhone (xóa)"
+  },
+  {
+    "file": "ui/key_letter.wav",
+    "type": "ui",
+    "bytes": 508,
+    "duration": 0,
+    "use": "Gõ phím iPhone (chữ)"
+  },
+  {
+    "file": "ui/key_mod.wav",
+    "type": "ui",
+    "bytes": 1942,
+    "duration": 0.02,
+    "use": "Gõ phím iPhone (shift/space)"
+  },
+  {
+    "file": "ui/pop_7e9Is8L.mp3",
+    "type": "ui",
+    "bytes": 8917,
+    "duration": 0.29,
+    "use": "Pop khi đổi thẻ comment"
+  },
+  {
+    "file": "ui/snd_send.wav",
+    "type": "ui",
+    "bytes": 44736,
+    "duration": 0.46,
+    "use": "Gửi tin nhắn"
+  },
+  {
+    "file": "ui/whoosh-transition.mp3",
+    "type": "ui",
+    "bytes": 25864,
+    "duration": 1,
+    "use": "Whoosh chuyển cảnh, meme hiện"
+  },
+  {
+    "file": "music/bg_music_117bpm.wav",
+    "type": "music",
+    "bytes": 5789580,
+    "duration": 32.82,
+    "use": "Nhạc nền top comment, 117 BPM"
+  },
+  {
+    "file": "music/hopeful.wav",
+    "type": "music",
+    "bytes": 1126258,
+    "duration": 11.73,
+    "use": "Nhạc hy vọng"
+  },
+  {
+    "file": "music/tension.wav",
+    "type": "music",
+    "bytes": 480178,
+    "duration": 5,
+    "use": "Nhạc căng thẳng"
+  },
+  {
+    "file": "memes/coffin_dance.mp4",
+    "type": "memes",
+    "bytes": 428720,
+    "duration": 4.53,
+    "width": 400,
+    "height": 224,
+    "use": "Coffin dance: đám tang, ra đi"
+  },
+  {
+    "file": "memes/confused_01.gif",
+    "type": "memes",
+    "bytes": 20848,
+    "duration": 0.8,
+    "width": 462,
+    "height": 480,
+    "use": "Ngơ ngác"
+  },
+  {
+    "file": "memes/crying_man.mp4",
+    "type": "memes",
+    "bytes": 347433,
+    "duration": 4.53,
+    "width": 472,
+    "height": 480,
+    "use": "Người đàn ông khóc"
+  },
+  {
+    "file": "memes/dead_inside.mp4",
+    "type": "memes",
+    "bytes": 89235,
+    "duration": 4,
+    "width": 480,
+    "height": 210,
+    "use": "Michael Scott \"I am dead inside\""
+  },
+  {
+    "file": "memes/deadpan_01.gif",
+    "type": "memes",
+    "bytes": 80510,
+    "duration": 1.87,
+    "width": 336,
+    "height": 480,
+    "use": "Nhìn trân trân, cạn lời"
+  },
+  {
+    "file": "memes/deadpan_cat.gif",
+    "type": "memes",
+    "bytes": 2330866,
+    "duration": 1.94,
+    "width": 480,
+    "height": 480,
+    "use": "Mèo nhìn trân trân"
+  },
+  {
+    "file": "memes/facepalm_laugh.mp4",
+    "type": "memes",
+    "bytes": 111601,
+    "duration": 3.53,
+    "width": 480,
+    "height": 384,
+    "use": "Ôm mặt cười"
+  },
+  {
+    "file": "memes/nick_young.gif",
+    "type": "memes",
+    "bytes": 980562,
+    "duration": 2.14,
+    "width": 268,
+    "height": 274,
+    "use": "Nick Young ??? (confused)"
+  },
+  {
+    "file": "memes/omg_cat.mp4",
+    "type": "memes",
+    "bytes": 26468,
+    "duration": 4.2,
+    "width": 480,
+    "height": 480,
+    "use": "Mèo OMG (sốc)"
+  },
+  {
+    "file": "memes/pablo_sad.gif",
+    "type": "memes",
+    "bytes": 4686183,
+    "duration": 3.6,
+    "width": 480,
+    "height": 480,
+    "use": "Pablo buồn, cô đơn"
+  },
+  {
+    "file": "memes/pepe_cry.mp4",
+    "type": "memes",
+    "bytes": 285557,
+    "duration": 4.27,
+    "width": 480,
+    "height": 480,
+    "use": "Pepe khóc"
+  },
+  {
+    "file": "memes/pray_hands.mp4",
+    "type": "memes",
+    "bytes": 367402,
+    "duration": 4.53,
+    "width": 372,
+    "height": 310,
+    "use": "Chắp tay cầu nguyện"
+  },
+  {
+    "file": "memes/rock_eyebrow.gif",
+    "type": "memes",
+    "bytes": 1150625,
+    "duration": 1.2,
+    "width": 480,
+    "height": 476,
+    "use": "The Rock nhướn mày (nghi ngờ)"
+  },
+  {
+    "file": "memes/shocked_01.gif",
+    "type": "memes",
+    "bytes": 8863948,
+    "duration": 7.94,
+    "width": 480,
+    "height": 480,
+    "use": "Sững người, sốc"
+  },
+  {
+    "file": "memes/sideeye_01.gif",
+    "type": "memes",
+    "bytes": 198641,
+    "duration": 1.34,
+    "width": 220,
+    "height": 253,
+    "use": "Liếc mắt nghi ngờ"
+  },
+  {
+    "file": "memes/stanley_stare.gif",
+    "type": "memes",
+    "bytes": 341642,
+    "duration": 1.8,
+    "width": 250,
+    "height": 173,
+    "use": "Stanley nhìn camera (awkward)"
+  },
+  {
+    "file": "memes/travolta.gif",
+    "type": "memes",
+    "bytes": 3795184,
+    "duration": 4.27,
+    "width": 480,
+    "height": 270,
+    "use": "John Travolta nhìn quanh ngơ ngác"
+  }
+]
